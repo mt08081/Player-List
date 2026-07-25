@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess Club FIDE Directory</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --border: #e2e8f0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .header h1 { margin-bottom: 8px; font-size: 2rem; }
+    .header p { color: #64748b; margin: 0; }
+
+    .controls {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    #search {
+      flex: 1;
+      min-width: 240px;
+      padding: 12px 16px;
+      font-size: 1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      outline: none;
+    }
+
+    #filter-rated {
+      padding: 12px 16px;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: white;
+      cursor: pointer;
+    }
+
+    .table-container {
+      background: var(--card-bg);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      overflow-x: auto;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th {
+      background: #f1f5f9;
+      padding: 14px 16px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    th:hover { background: #e2e8f0; }
+
+    td {
+      padding: 14px 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    tr:hover td { background-color: #f8fafc; }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    .unrated {
+      background: #f1f5f9;
+      color: #94a3b8;
+      font-weight: normal;
+    }
+
+    .fide-link {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .fide-link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>♟️ Club Player Ratings</h1>
+    <p>Official FIDE Ratings across Classical, Rapid, and Blitz time controls.</p>
+  </div>
+
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search by player name or FIDE ID..." oninput="applyFilters()">
+    <select id="filter-rated" onchange="applyFilters()">
+      <option value="all">Show All Players</option>
+      <option value="rapid">Has Rapid Rating</option>
+      <option value="blitz">Has Blitz Rating</option>
+      <option value="std">Has Classical Rating</option>
+    </select>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th onclick="sortTable('name')">Name ⇕</th>
+          <th onclick="sortTable('fide_id')">FIDE ID ⇕</th>
+          <th onclick="sortTable('std')">Classical ⇕</th>
+          <th onclick="sortTable('rapid')">Rapid ⇕</th>
+          <th onclick="sortTable('blitz')">Blitz ⇕</th>
+        </tr>
+      </thead>
+      <tbody id="player-table"></tbody>
+    </table>
+  </div>
+
+  <script>
+    let players = [];
+    let sortDirection = {};
+
+    // Load rating data
+    fetch('players.json')
+      .then(res => res.json())
+      .then(data => {
+        players = data;
+        renderTable(players);
+      });
+
+    function renderTable(data) {
+      const tbody = document.getElementById('player-table');
+      if (data.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="5" style="text-align:center; color:#94a3b8; padding:24px;">No players found</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = data.map(p => `
+        <tr>
+          <td><strong>${p.name}</strong></td>
+          <td>${p.fide_id ? `<a class="fide-link" href="https://ratings.fide.com/profile/${p.fide_id}" target="_blank">${p.fide_id}</a>` : '<span class="unrated">N/A</span>'}</td>
+          <td>${renderBadge(p.std)}</td>
+          <td>${renderBadge(p.rapid)}</td>
+          <td>${renderBadge(p.blitz)}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderBadge(val) {
+      return typeof val === 'number' 
+        ? `<span class="badge">${val}</span>` 
+        : `<span class="badge unrated">Unrated</span>`;
+    }
+
+    function applyFilters() {
+      const query = document.getElementById('search').value.toLowerCase().trim();
+      const filterMode = document.getElementById('filter-rated').value;
+
+      const filtered = players.filter(p => {
+        const matchesQuery = p.name.toLowerCase().includes(query) || 
+                             (p.fide_id && p.fide_id.toString().includes(query));
+        
+        let matchesFilter = true;
+        if (filterMode === 'rapid') matchesFilter = typeof p.rapid === 'number';
+        if (filterMode === 'blitz') matchesFilter = typeof p.blitz === 'number';
+        if (filterMode === 'std') matchesFilter = typeof p.std === 'number';
+
+        return matchesQuery && matchesFilter;
+      });
+
+      renderTable(filtered);
+    }
+
+    function sortTable(key) {
+      sortDirection[key] = !sortDirection[key];
+      const asc = sortDirection[key];
+
+      players.sort((a, b) => {
+        let valA = a[key] ?? -1;
+        let valB = b[key] ?? -1;
+
+        if (typeof valA === 'string' && valA === 'Unrated') valA = -1;
+        if (typeof valB === 'string' && valB === 'Unrated') valB = -1;
+
+        if (valA < valB) return asc ? -1 : 1;
+        if (valA > valB) return asc ? 1 : -1;
+        return 0;
+      });
+
+      applyFilters();
+    }
+  </script>
+</body>
+</html>
