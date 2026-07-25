@@ -6,11 +6,13 @@
   <title>Chess Club FIDE Directory</title>
   <style>
     :root {
-      --primary: #2563eb;
-      --bg: #f8fafc;
-      --card-bg: #ffffff;
-      --text: #0f172a;
-      --border: #e2e8f0;
+      --primary: #60a5fa;
+      --bg: #0b1220;
+      --card-bg: #111a2e;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --border: #22314d;
+      --surface: #0f172a;
     }
 
     body {
@@ -28,7 +30,7 @@
     }
 
     .header h1 { margin-bottom: 8px; font-size: 2rem; }
-    .header p { color: #64748b; margin: 0; }
+    .header p { color: var(--muted); margin: 0; }
 
     .controls {
       display: flex;
@@ -44,15 +46,20 @@
       font-size: 1rem;
       border: 1px solid var(--border);
       border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
       outline: none;
     }
+
+    #search::placeholder { color: var(--muted); }
 
     #filter-rated {
       padding: 12px 16px;
       font-size: 0.95rem;
       border: 1px solid var(--border);
       border-radius: 8px;
-      background: white;
+      background: var(--surface);
+      color: var(--text);
       cursor: pointer;
     }
 
@@ -61,7 +68,7 @@
       border-radius: 12px;
       border: 1px solid var(--border);
       overflow-x: auto;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
 
     table {
@@ -71,21 +78,21 @@
     }
 
     th {
-      background: #f1f5f9;
+      background: #16233b;
       padding: 14px 16px;
       font-weight: 600;
       cursor: pointer;
       user-select: none;
     }
 
-    th:hover { background: #e2e8f0; }
+    th:hover { background: #1d2d4a; }
 
     td {
       padding: 14px 16px;
       border-top: 1px solid var(--border);
     }
 
-    tr:hover td { background-color: #f8fafc; }
+    tr:hover td { background-color: #17243d; }
 
     .badge {
       display: inline-block;
@@ -93,13 +100,13 @@
       border-radius: 6px;
       font-weight: 600;
       font-size: 0.9rem;
-      background: #e0f2fe;
-      color: #0369a1;
+      background: #1e3a5f;
+      color: #bfdbfe;
     }
 
     .unrated {
-      background: #f1f5f9;
-      color: #94a3b8;
+      background: #1f2937;
+      color: #a8b4c8;
       font-weight: normal;
     }
 
@@ -115,8 +122,8 @@
 <body>
 
   <div class="header">
-    <h1>♟️ Club Player Ratings</h1>
-    <p>Official FIDE Ratings across Classical, Rapid, and Blitz time controls.</p>
+    <h1>Chessedicts PlayerBase</h1>
+    <p>Official FIDE Ratings across Classical, Rapid, and Blitz time controls of everyone who has taken part in our tournaments.</p>
   </div>
 
   <div class="controls">
@@ -159,7 +166,7 @@
     function renderTable(data) {
       const tbody = document.getElementById('player-table');
       if (data.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="5" style="text-align:center; color:#94a3b8; padding:24px;">No players found</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="5" style="text-align:center; color:var(--muted); padding:24px;">No players found</td></tr>';
         return;
       }
 
