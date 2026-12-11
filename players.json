@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T08:08:34Z",
-  "count": 286,
+  "updated_at": "2026-12-11T08:32:08Z",
+  "count": 287,
   "players": [
     {
       "name": "Muhammad Younus",
@@ -77,8 +77,7 @@
       "rapid": 1875,
       "blitz": 1899,
       "inactive": [
-        "blitz",
-        "std"
+        "blitz"
       ]
     },
     {
@@ -90,8 +89,7 @@
       "rapid": 1895,
       "blitz": 1775,
       "inactive": [
-        "blitz",
-        "std"
+        "blitz"
       ]
     },
     {
@@ -172,9 +170,7 @@
       "std": 1808,
       "rapid": 1789,
       "blitz": null,
-      "inactive": [
-        "std"
-      ]
+      "inactive": []
     },
     {
       "name": "Aun Muhammad Asad",
@@ -184,6 +180,16 @@
       "std": 1556,
       "rapid": 1807,
       "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Mohammad Ebad Ur Rehman",
+      "fide_id": 7817380,
+      "title": null,
+      "fed": "PAK",
+      "std": 1798,
+      "rapid": 1701,
+      "blitz": 1751,
       "inactive": []
     },
     {
@@ -501,8 +507,7 @@
       "rapid": 1669,
       "blitz": 1610,
       "inactive": [
-        "blitz",
-        "std"
+        "blitz"
       ]
     },
     {
@@ -564,8 +569,7 @@
       "rapid": 1569,
       "blitz": 1646,
       "inactive": [
-        "blitz",
-        "std"
+        "blitz"
       ]
     },
     {
@@ -808,9 +812,7 @@
       "std": 1540,
       "rapid": 1536,
       "blitz": null,
-      "inactive": [
-        "std"
-      ]
+      "inactive": []
     },
     {
       "name": "Muhammad Sayam Hussain",
