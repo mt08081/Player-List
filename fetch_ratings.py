@@ -1,53 +1,25 @@
 from __future__ import annotations
 
+import argparse
 import csv
-import io
 import json
 import re
 import time
-import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 import requests
-from bs4 import BeautifulSoup
 
 BASE_DIR = Path(__file__).resolve().parent
 CSV_FILE = BASE_DIR / "Player List - All Players.csv"
 OUTPUT_FILE = BASE_DIR / "players.json"
-BULK_URL = "https://ratings.fide.com/download/players_list.zip"
+LICHESS_FIDE_API = "https://lichess.org/api/fide/player/{fide_id}"
 
 HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-    ),
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.5",
+    "Accept": "application/json",
+    "User-Agent": "ChessedictsPlayerBase/1.0 (+https://github.com/mt08081/Player-List)",
 }
-
-BULK_COLUMNS = [
-    "ID Number",
-    "Name",
-    "Fed",
-    "Sex",
-    "Tit",
-    "WTit",
-    "OTit",
-    "FOA",
-    "SRtng",
-    "SGm",
-    "SK",
-    "RRtng",
-    "RGm",
-    "Rk",
-    "BRtng",
-    "BGm",
-    "BK",
-    "B-day",
-    "Flag",
-]
 
 TITLE_MAP = {
     "grandmaster": "GM",
@@ -70,46 +42,6 @@ TITLE_MAP = {
     "wm": "WIM",
     "wf": "WFM",
     "wc": "WCM",
-}
-
-FED_MAP = {
-    "pakistan": "PAK",
-    "india": "IND",
-    "united states of america": "USA",
-    "united states": "USA",
-    "usa": "USA",
-    "united arab emirates": "UAE",
-    "uae": "UAE",
-    "england": "ENG",
-    "united kingdom": "ENG",
-    "scotland": "SCO",
-    "wales": "WLS",
-    "canada": "CAN",
-    "saudi arabia": "KSA",
-    "qatar": "QAT",
-    "oman": "OMA",
-    "bahrain": "BRN",
-    "kuwait": "KUW",
-    "germany": "GER",
-    "france": "FRA",
-    "spain": "ESP",
-    "italy": "ITA",
-    "netherlands": "NED",
-    "australia": "AUS",
-    "china": "CHN",
-    "russia": "RUS",
-    "turkey": "TUR",
-    "turkiye": "TUR",
-    "bangladesh": "BAN",
-    "sri lanka": "SRI",
-    "iran": "IRI",
-    "afghanistan": "AFG",
-    "malaysia": "MAS",
-    "singapore": "SGP",
-    "indonesia": "INA",
-    "egypt": "EGY",
-    "south africa": "RSA",
-    "fide": "FID",
 }
 
 LOWER_PARTICLES = {"ul", "bin", "ur", "al", "el", "de", "la", "van", "von", "bin-"}
@@ -158,8 +90,10 @@ def normalize_name(raw_name: str) -> str:
     return text
 
 
-def _map_title(raw_title: str) -> str | None:
-    cleaned = re.sub(r"\s+", " ", raw_title or "").strip()
+def _map_title(raw_title: Any) -> str | None:
+    if not raw_title:
+        return None
+    cleaned = re.sub(r"\s+", " ", str(raw_title)).strip()
     if not cleaned or cleaned.lower() == "none":
         return None
     mapped = TITLE_MAP.get(cleaned.lower())
@@ -170,224 +104,15 @@ def _map_title(raw_title: str) -> str | None:
     return cleaned.upper() if len(cleaned) <= 4 else cleaned
 
 
-def _map_federation(country_text: str, flag_code: str | None) -> str | None:
-    cleaned = re.sub(r"\s+", " ", country_text or "").strip()
-    if cleaned:
-        mapped = FED_MAP.get(cleaned.lower())
-        if mapped:
-            return mapped
-    if flag_code:
-        code = flag_code.strip().upper()
-        if code:
-            return code
-    if cleaned:
-        alpha = re.sub(r"[^A-Za-z]", "", cleaned).upper()
-        if alpha:
-            return alpha[:3]
-    return None
-
-
-def _parse_positive_rating(raw_val: str) -> int | None:
-    cleaned = raw_val.strip()
-    if cleaned.isdigit():
-        num = int(cleaned)
-        return num if num > 0 else None
-    return None
-
-
-def _compute_slices(header_line: str) -> dict[str, tuple[int, int | None]]:
-    positions: list[tuple[str, int]] = []
-    cursor = 0
-    for col in BULK_COLUMNS:
-        idx = header_line.find(col, cursor)
-        if idx == -1:
-            raise ValueError(f"Column {col!r} not found in FIDE bulk header: {header_line!r}")
-        positions.append((col, idx))
-        cursor = idx + len(col)
-
-    slices: dict[str, tuple[int, int | None]] = {}
-    for i, (col, start) in enumerate(positions):
-        end = positions[i + 1][1] if i + 1 < len(positions) else None
-        slices[col] = (start, end)
-    return slices
-
-
-def fetch_bulk_profiles(
-    session: requests.Session, target_ids: set[int]
-) -> dict[int, dict[str, Any]]:
-    """Download FIDE's official players_list.zip and extract matched player records."""
-    print(f"Downloading official FIDE list from {BULK_URL} ...")
-    res = session.get(BULK_URL, headers=HEADERS, timeout=120)
-    res.raise_for_status()
-
-    wanted_strs = {str(fid) for fid in target_ids}
-    matched: dict[int, dict[str, Any]] = {}
-
-    with zipfile.ZipFile(io.BytesIO(res.content)) as zf:
-        members = zf.namelist()
-        if not members:
-            raise ValueError("Empty FIDE bulk zip archive")
-        with zf.open(members[0]) as fh:
-            header_line = fh.readline().decode("utf-8", errors="replace").rstrip("\r\n")
-            slices = _compute_slices(header_line)
-            id_slice = slices["ID Number"]
-
-            for raw_line in fh:
-                id_token = raw_line[id_slice[0] : id_slice[1]].decode("ascii", errors="ignore").strip()
-                if id_token not in wanted_strs:
-                    continue
-
-                line = raw_line.decode("utf-8", errors="replace").rstrip("\r\n")
-                fid = int(id_token)
-
-                def col(name: str) -> str:
-                    s, e = slices[name]
-                    return line[s:e] if e is not None else line[s:]
-
-                raw_name = col("Name").strip()
-                fed = col("Fed").strip().upper() or None
-                tit_raw = col("Tit").strip() or col("WTit").strip()
-                title = _map_title(tit_raw) if tit_raw else None
-
-                std = _parse_positive_rating(col("SRtng"))
-                rapid = _parse_positive_rating(col("RRtng"))
-                blitz = _parse_positive_rating(col("BRtng"))
-
-                flag = col("Flag").strip().lower()
-                inactive: list[str] = []
-                if "i" in flag and std is not None:
-                    inactive.append("std")
-
-                matched[fid] = {
-                    "name": normalize_name(raw_name) if raw_name else None,
-                    "fide_id": fid,
-                    "title": title,
-                    "fed": fed,
-                    "std": std,
-                    "rapid": rapid,
-                    "blitz": blitz,
-                    "inactive": inactive,
-                }
-
-    print(f"Matched {len(matched)}/{len(target_ids)} players in official FIDE bulk list.")
-    return matched
-
-
-def extract_fide_profile(html_content: str) -> dict[str, Any]:
-    """Parse canonical name, title, federation, ratings, and inactive flags from FIDE HTML."""
-    soup = BeautifulSoup(html_content, "html.parser")
-
-    name = None
-    h1 = soup.find("h1", class_="player-title")
-    if h1:
-        raw_title_name = h1.get_text(" ", strip=True)
-        if raw_title_name:
-            name = normalize_name(raw_title_name)
-
-    ratings: dict[str, int | None] = {"std": None, "rapid": None, "blitz": None}
-    inactive: list[str] = []
-
-    time_controls = [
-        ("std", "profile-standart"),
-        ("rapid", "profile-rapid"),
-        ("blitz", "profile-blitz"),
-    ]
-
-    for tc_key, class_name in time_controls:
-        container = soup.find("div", class_=lambda c: c and class_name in c)
-        val: int | None = None
-        container_text = ""
-
-        if container:
-            container_text = container.get_text(" ", strip=True)
-            p_tag = container.find("p")
-            if p_tag:
-                val_str = p_tag.get_text(strip=True)
-                if val_str.isdigit():
-                    val = int(val_str)
-
-        if val is None:
-            m = re.search(
-                rf"{class_name}[^>]*>.*?<p[^>]*>(.*?)</p>",
-                html_content,
-                re.DOTALL | re.IGNORECASE,
-            )
-            if m:
-                candidate = m.group(1).strip()
-                if candidate.isdigit():
-                    val = int(candidate)
-
-        ratings[tc_key] = val
-        if val is not None and "inactive" in container_text.lower():
-            inactive.append(tc_key)
-
-    title = None
-    title_block = soup.find("div", class_="profile-info-title")
-    if title_block:
-        p_tag = title_block.find("p")
-        if p_tag:
-            title = _map_title(p_tag.get_text(" ", strip=True))
-
-    fed = None
-    country_block = soup.find("div", class_="profile-info-country")
-    if country_block:
-        flag_code = None
-        img = country_block.find("img")
-        if img and img.get("src"):
-            m_flag = re.search(r"/([a-zA-Z]{2,3})\.svg", img["src"])
-            if m_flag:
-                flag_code = m_flag.group(1)
-        country_name = country_block.get_text(" ", strip=True)
-        fed = _map_federation(country_name, flag_code)
-
-    return {
-        "name": name,
-        "title": title,
-        "fed": fed,
-        "std": ratings["std"],
-        "rapid": ratings["rapid"],
-        "blitz": ratings["blitz"],
-        "inactive": inactive,
-    }
-
-
 def _to_rating_int(val: Any) -> int | None:
     if isinstance(val, bool) or val is None:
         return None
     if isinstance(val, int):
-        return val
+        return val if val > 0 else None
     if isinstance(val, str) and val.strip().isdigit():
-        return int(val.strip())
+        num = int(val.strip())
+        return num if num > 0 else None
     return None
-
-
-def load_existing_cache(path: Path) -> dict[int, dict[str, Any]]:
-    if not path.exists():
-        return {}
-    try:
-        raw = json.loads(path.read_text(encoding="utf-8"))
-        items = raw.get("players", []) if isinstance(raw, dict) else raw
-        cache: dict[int, dict[str, Any]] = {}
-        for item in items:
-            fid = item.get("fide_id")
-            if fid is None:
-                continue
-            fid_int = int(fid)
-            if fid_int not in cache:
-                cache[fid_int] = {
-                    "name": normalize_name(item.get("name", "")),
-                    "fide_id": fid_int,
-                    "title": item.get("title"),
-                    "fed": item.get("fed"),
-                    "std": _to_rating_int(item.get("std")),
-                    "rapid": _to_rating_int(item.get("rapid")),
-                    "blitz": _to_rating_int(item.get("blitz")),
-                    "inactive": list(item.get("inactive") or []),
-                }
-        return cache
-    except Exception as exc:
-        print(f"[warn] Could not read cache {path}: {exc}")
-        return {}
 
 
 def _parse_fide_id(raw_id: Any) -> int | None:
@@ -398,9 +123,7 @@ def _parse_fide_id(raw_id: Any) -> int | None:
         return None
     if text.endswith(".0"):
         text = text[:-2]
-    if text.isdigit():
-        return int(text)
-    return None
+    return int(text) if text.isdigit() else None
 
 
 def load_csv_players(path: Path) -> list[tuple[int, str]]:
@@ -413,66 +136,116 @@ def load_csv_players(path: Path) -> list[tuple[int, str]]:
             raw_id = row.get("FideID")
             fide_id = _parse_fide_id(raw_id)
             if fide_id is None:
-                print(f"[warn] Row {idx} skipped (missing/invalid FideID {raw_id!r}): {row.get('Name')}")
+                print(f"[warn] Row {idx} skipped (missing/invalid FideID {raw_id!r}): {row.get('Name')}", flush=True)
                 continue
             if fide_id in seen:
-                print(f"[warn] Duplicate FideID {fide_id} skipped at row {idx}")
+                print(f"[warn] Duplicate FideID {fide_id} skipped at row {idx}", flush=True)
                 continue
             seen.add(fide_id)
             entries.append((fide_id, normalize_name(str(row.get("Name", "")))))
     return entries
 
 
-def fetch_player(
+def load_existing_cache(path: Path) -> dict[int, dict[str, Any]]:
+    if not path.exists():
+        return {}
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+        items = raw.get("players", []) if isinstance(raw, dict) else raw
+        cache: dict[int, dict[str, Any]] = {}
+        for item in items:
+            fid = _parse_fide_id(item.get("fide_id"))
+            if fid is None or fid in cache:
+                continue
+            cache[fid] = {
+                "name": normalize_name(item.get("name", "")),
+                "fide_id": fid,
+                "title": item.get("title"),
+                "fed": item.get("fed"),
+                "std": _to_rating_int(item.get("std")),
+                "rapid": _to_rating_int(item.get("rapid")),
+                "blitz": _to_rating_int(item.get("blitz")),
+                "inactive": list(item.get("inactive") or []),
+            }
+        return cache
+    except Exception as exc:
+        print(f"[warn] Could not read cache {path}: {exc}", flush=True)
+        return {}
+
+
+def fetch_lichess_fide(
     session: requests.Session,
     fide_id: int,
     fallback_name: str,
     cached: dict[str, Any] | None,
-) -> tuple[dict[str, Any], bool]:
-    url = f"https://ratings.fide.com/profile/{fide_id}"
-    last_err: str | None = None
+) -> tuple[dict[str, Any], str]:
+    """Fetch player record from Lichess's official public FIDE API."""
+    url = LICHESS_FIDE_API.format(fide_id=fide_id)
+    last_err = ""
 
     for attempt in range(3):
         try:
-            res = session.get(url, headers=HEADERS, timeout=12)
+            res = session.get(url, headers=HEADERS, timeout=(10, 15))
             if res.status_code == 200:
-                if "player-title" in res.text or "profile-standart" in res.text:
-                    profile = extract_fide_profile(res.text)
-                    return {
-                        "name": profile["name"] or fallback_name,
-                        "fide_id": fide_id,
-                        "title": profile["title"],
-                        "fed": profile["fed"],
-                        "std": profile["std"],
-                        "rapid": profile["rapid"],
-                        "blitz": profile["blitz"],
-                        "inactive": profile["inactive"],
-                    }, True
-                last_err = f"Invalid/empty FIDE HTML (len={len(res.text)})"
-            else:
-                last_err = f"HTTP {res.status_code}"
-                if res.status_code not in (429, 500, 502, 503, 504):
-                    break
+                data = res.json()
+                std = _to_rating_int(data.get("standard"))
+                rapid = _to_rating_int(data.get("rapid"))
+                blitz = _to_rating_int(data.get("blitz"))
+                fed = (data.get("federation") or "").strip().upper() or None
+                title = _map_title(data.get("title"))
+                name = normalize_name(data.get("name")) if data.get("name") else fallback_name
+
+                inactive_set: set[str] = set()
+                if data.get("inactive") and std is not None:
+                    inactive_set.add("std")
+                if cached and cached.get("inactive"):
+                    for tc in ("rapid", "blitz"):
+                        rating_val = rapid if tc == "rapid" else blitz
+                        if rating_val is not None and cached.get(tc) == rating_val and tc in cached["inactive"]:
+                            inactive_set.add(tc)
+
+                return {
+                    "name": name,
+                    "fide_id": fide_id,
+                    "title": title,
+                    "fed": fed,
+                    "std": std,
+                    "rapid": rapid,
+                    "blitz": blitz,
+                    "inactive": sorted(inactive_set),
+                }, "ok"
+
+            if res.status_code == 404:
+                if cached:
+                    return cached, "not_found"
+                return {
+                    "name": fallback_name,
+                    "fide_id": fide_id,
+                    "title": None,
+                    "fed": None,
+                    "std": None,
+                    "rapid": None,
+                    "blitz": None,
+                    "inactive": [],
+                }, "not_found"
+
+            last_err = f"HTTP {res.status_code}"
+            if res.status_code == 429:
+                retry_after = res.headers.get("Retry-After", "")
+                wait = float(retry_after) if retry_after.isdigit() else (2.0 * (attempt + 1))
+                time.sleep(min(wait, 15.0))
+                continue
+            if res.status_code < 500:
+                break
         except Exception as exc:
             last_err = str(exc)
 
         if attempt < 2:
-            time.sleep(0.8 * (2 ** attempt))
+            time.sleep([2.0, 5.0, 10.0][attempt])
 
+    print(f"[warn] {fide_id} ({fallback_name}): {last_err}", flush=True)
     if cached:
-        print(f"[fallback-cache] {fide_id} ({fallback_name}): {last_err}")
-        return {
-            "name": cached.get("name") or fallback_name,
-            "fide_id": fide_id,
-            "title": cached.get("title"),
-            "fed": cached.get("fed"),
-            "std": cached.get("std"),
-            "rapid": cached.get("rapid"),
-            "blitz": cached.get("blitz"),
-            "inactive": cached.get("inactive") or [],
-        }, False
-
-    print(f"[warn] {fide_id} ({fallback_name}): {last_err}")
+        return cached, "error"
     return {
         "name": fallback_name,
         "fide_id": fide_id,
@@ -482,7 +255,7 @@ def fetch_player(
         "rapid": None,
         "blitz": None,
         "inactive": [],
-    }, False
+    }, "error"
 
 
 def sort_key(player: dict[str, Any]) -> tuple[int, int, int, int, str]:
@@ -494,76 +267,60 @@ def sort_key(player: dict[str, Any]) -> tuple[int, int, int, int, str]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Sync Chessedicts FIDE player ratings.")
+    parser.add_argument(
+        "--new-only",
+        action="store_true",
+        help="Only fetch FIDE IDs not already present in players.json.",
+    )
+    parser.add_argument(
+        "--delay",
+        type=float,
+        default=0.12,
+        help="Polite delay in seconds between Lichess API requests (default: 0.12).",
+    )
+    args = parser.parse_args()
+
     cache = load_existing_cache(OUTPUT_FILE)
     csv_entries = load_csv_players(CSV_FILE)
     total = len(csv_entries)
-    target_ids = {fid for fid, _ in csv_entries}
-    print(f"Syncing {total} unique players from {CSV_FILE.name}...")
+    mode_label = "new-only" if args.new_only else "full"
+    print(f"Syncing {total} unique players from {CSV_FILE.name} (mode={mode_label})...", flush=True)
 
     session = requests.Session()
-    bulk_map: dict[int, dict[str, Any]] = {}
-    try:
-        bulk_map = fetch_bulk_profiles(session, target_ids)
-    except Exception as exc:
-        print(f"[warn] Bulk download failed ({exc}); falling back to profile/cache sync.")
-
     results: list[dict[str, Any]] = []
-    missing_entries: list[tuple[int, str]] = []
+    attempted = 0
+    live_ok = 0
+    not_found = 0
+    errors = 0
+    reused = 0
 
     for fid, fallback_name in csv_entries:
-        if fid in bulk_map:
-            row = bulk_map[fid]
-            cached = cache.get(fid)
-            # Preserve per-time-control inactive flags from cache if ratings match, else keep bulk inactive
-            inactive = list(row["inactive"])
-            if cached and cached.get("inactive"):
-                merged_inactive = set(inactive)
-                for tc in ("rapid", "blitz"):
-                    if row[tc] is not None and cached.get(tc) == row[tc] and tc in cached["inactive"]:
-                        merged_inactive.add(tc)
-                inactive = sorted(merged_inactive)
-            results.append({
-                "name": row["name"] or fallback_name,
-                "fide_id": fid,
-                "title": row["title"],
-                "fed": row["fed"],
-                "std": row["std"],
-                "rapid": row["rapid"],
-                "blitz": row["blitz"],
-                "inactive": inactive,
-            })
-        else:
-            missing_entries.append((fid, fallback_name))
+        cached = cache.get(fid)
+        if args.new_only and cached is not None:
+            results.append(cached)
+            reused += 1
+            continue
 
-    live_fallback_ok = 0
-    if missing_entries:
-        if len(missing_entries) <= 20:
-            print(f"Fetching {len(missing_entries)} remaining player(s) individually...")
-            for idx, (fid, fallback_name) in enumerate(missing_entries):
-                if idx > 0:
-                    time.sleep(1.0)
-                player, ok = fetch_player(session, fid, fallback_name, cache.get(fid))
-                if ok:
-                    live_fallback_ok += 1
-                results.append(player)
-        else:
-            print(f"[warn] {len(missing_entries)} missing from bulk list (>20); using cache/fallback.")
-            for fid, fallback_name in missing_entries:
-                cached = cache.get(fid)
-                results.append(cached if cached else {
-                    "name": fallback_name,
-                    "fide_id": fid,
-                    "title": None,
-                    "fed": None,
-                    "std": None,
-                    "rapid": None,
-                    "blitz": None,
-                    "inactive": [],
-                })
+        if attempted > 0 and args.delay > 0:
+            time.sleep(args.delay)
 
-    if not bulk_map and live_fallback_ok == 0:
+        attempted += 1
+        player, status = fetch_lichess_fide(session, fid, fallback_name, cached)
+        if status == "ok":
+            live_ok += 1
+        elif status == "not_found":
+            not_found += 1
+        else:
+            errors += 1
+        results.append(player)
+
+        if attempted % 50 == 0:
+            print(f"Fetched {attempted} players (ok={live_ok}, 404={not_found}, err={errors})...", flush=True)
+
+    if attempted > 0 and live_ok == 0 and not_found == 0:
         raise SystemExit(
-            "[error] Bulk FIDE download failed and no live profile fallback succeeded; "
+            "[error] Lichess FIDE API unreachable (all requests failed); "
             "aborting without overwriting players.json."
         )
 
@@ -577,7 +334,8 @@ def main() -> None:
     OUTPUT_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(
         f"Done! Wrote {len(results)} players to {OUTPUT_FILE.name} "
-        f"(bulk={len(bulk_map)}, profile_live={live_fallback_ok}/{len(missing_entries)})."
+        f"(reused={reused}, fetched_ok={live_ok}, not_found={not_found}, err={errors}).",
+        flush=True,
     )
 
 

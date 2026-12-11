@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T07:43:38Z",
-  "count": 285,
+  "updated_at": "2026-12-11T08:08:34Z",
+  "count": 286,
   "players": [
     {
       "name": "Muhammad Younus",
@@ -10,6 +10,16 @@
       "std": 2065,
       "rapid": 2085,
       "blitz": 2096,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Shahzeb",
+      "fide_id": 7804806,
+      "title": null,
+      "fed": "PAK",
+      "std": 1895,
+      "rapid": 2023,
+      "blitz": 1941,
       "inactive": []
     },
     {

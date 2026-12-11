@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -34,12 +34,12 @@ jobs:
         shell: bash
         run: |
           if [[ "${{ github.event_name }}" == "schedule" || "${{ github.event_name }}" == "workflow_dispatch" ]]; then
-            echo "should_sync=true" >> "$GITHUB_OUTPUT"
+            echo "sync_mode=full" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
           if [[ ! -f "players.json" ]]; then
-            echo "should_sync=true" >> "$GITHUB_OUTPUT"
+            echo "sync_mode=full" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
@@ -49,33 +49,40 @@ jobs:
           elif git rev-parse HEAD~1 >/dev/null 2>&1; then
             CHANGED=$(git diff --name-only HEAD~1 HEAD)
           else
-            echo "should_sync=true" >> "$GITHUB_OUTPUT"
+            echo "sync_mode=full" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
-          if echo "$CHANGED" | grep -Eq '^(Player List - All Players\.csv|fetch_ratings\.py)$'; then
-            echo "should_sync=true" >> "$GITHUB_OUTPUT"
+          if echo "$CHANGED" | grep -Eq '^fetch_ratings\.py$'; then
+            echo "sync_mode=full" >> "$GITHUB_OUTPUT"
+          elif echo "$CHANGED" | grep -Eq '^Player List - All Players\.csv$'; then
+            echo "sync_mode=new-only" >> "$GITHUB_OUTPUT"
           else
-            echo "should_sync=false" >> "$GITHUB_OUTPUT"
+            echo "sync_mode=none" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Set up Python
-        if: steps.check.outputs.should_sync == 'true'
-        uses: actions/setup-python@v5
+        if: steps.check.outputs.sync_mode != 'none'
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: "pip"
 
       - name: Install Python dependencies
-        if: steps.check.outputs.should_sync == 'true'
+        if: steps.check.outputs.sync_mode != 'none'
         run: pip install -r requirements.txt
 
       - name: Sync FIDE ratings into players.json
-        if: steps.check.outputs.should_sync == 'true'
-        run: python fetch_ratings.py
+        if: steps.check.outputs.sync_mode != 'none'
+        run: |
+          if [[ "${{ steps.check.outputs.sync_mode }}" == "new-only" ]]; then
+            python fetch_ratings.py --new-only
+          else
+            python fetch_ratings.py
+          fi
 
       - name: Commit updated players.json
-        if: steps.check.outputs.should_sync == 'true'
+        if: steps.check.outputs.sync_mode != 'none'
         run: |
           if git diff --quiet players.json; then
             echo "No changes to players.json."
@@ -96,10 +103,10 @@ jobs:
           cp -r assets _site/assets
 
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
@@ -112,4 +119,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
