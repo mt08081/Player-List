@@ -1,1521 +1,2886 @@
-[
-  {
-    "name": "Younus, Muhammad",
-    "fide_id": 7800592,
-    "std": 2083,
-    "rapid": 2079,
-    "blitz": 2096
-  },
-  {
-    "name": "Ansari, Raees",
-    "fide_id": 7802900,
-    "std": 1855,
-    "rapid": 1920,
-    "blitz": 1840
-  },
-  {
-    "name": "Khatri, Saleem",
-    "fide_id": 7816618,
-    "std": 1807,
-    "rapid": 1886,
-    "blitz": 1775
-  },
-  {
-    "name": "mehmood, al haaj",
-    "fide_id": 7802897,
-    "std": 1850,
-    "rapid": 1875,
-    "blitz": 1899
-  },
-  {
-    "name": "Hussain, Sabir",
-    "fide_id": 7824670,
-    "std": 1852,
-    "rapid": 1885,
-    "blitz": 1757
-  },
-  {
-    "name": "Haroon, Mohammad",
-    "fide_id": 7839669,
-    "std": 1846,
-    "rapid": 1876,
-    "blitz": 1823
-  },
-  {
-    "name": "Hussain, Shakir",
-    "fide_id": 7804938,
-    "std": 1809,
-    "rapid": 1845,
-    "blitz": 1810
-  },
-  {
-    "name": "haq, Imtiaz ul",
-    "fide_id": 7818793,
-    "std": 1808,
-    "rapid": 1809,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Akhtar, Aneeq",
-    "fide_id": 111105003,
-    "std": 1754,
-    "rapid": 1768,
-    "blitz": 1791
-  },
-  {
-    "name": "Sarfaraz, Sameez",
-    "fide_id": 7819684,
-    "std": "Unrated",
-    "rapid": 1725,
-    "blitz": 1712
-  },
-  {
-    "name": "Ziyaan,",
-    "fide_id": 7828810,
-    "std": "Unrated",
-    "rapid": 1691,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rizvi, Syed Komail Abbas",
-    "fide_id": 7818157,
-    "std": 1696,
-    "rapid": 1717,
-    "blitz": 1669
-  },
-  {
-    "name": "Majid, Ahmed",
-    "fide_id": 7820828,
-    "std": 1642,
-    "rapid": 1667,
-    "blitz": 1610
-  },
-  {
-    "name": "Zain, Muhammad",
-    "fide_id": 7836694,
-    "std": "Unrated",
-    "rapid": 1758,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Tariq, Muhammad Hassaan",
-    "fide_id": 7821751,
-    "std": "Unrated",
-    "rapid": 1673,
-    "blitz": 1599
-  },
-  {
-    "name": "Khan, Muhammad Asim",
-    "fide_id": 7820470,
-    "std": 1637,
-    "rapid": 1687,
-    "blitz": 1605
-  },
-  {
-    "name": "Siddiqui, Hussain Ahmed",
-    "fide_id": 7819293,
-    "std": "Unrated",
-    "rapid": 1613,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Attara, Muhammad Ayaan",
-    "fide_id": 7834403,
-    "std": "Unrated",
-    "rapid": 1660,
-    "blitz": 1640
-  },
-  {
-    "name": "Fayyaz, Mahrez",
-    "fide_id": 7837100,
-    "std": "Unrated",
-    "rapid": 1582,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Amir, Salahuddin",
-    "fide_id": 7818092,
-    "std": 1617,
-    "rapid": 1569,
-    "blitz": 1646
-  },
-  {
-    "name": "Jamali, Fayyaz Sarwar",
-    "fide_id": 7857500,
-    "std": "Unrated",
-    "rapid": 1552,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Zain, Muhammad Bilal",
-    "fide_id": 7818360,
-    "std": 1540,
-    "rapid": 1536,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khoja, Aariz Ali",
-    "fide_id": 7858817,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Hanzala, Abbas",
-    "fide_id": 7851731,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Narejo, Abdul Hafeez",
-    "fide_id": 7859813,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rauf, Abdul",
-    "fide_id": 7831048,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ahsan, Adnan",
-    "fide_id": 7859732,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Haris",
-    "fide_id": 7851561,
-    "std": "Unrated",
-    "rapid": 1667,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Maadhav, Kumar",
-    "fide_id": 7840594,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Mohit, Kumar",
-    "fide_id": 7840560,
-    "std": "Unrated",
-    "rapid": 1602,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Zeeshan, Lavizah",
-    "fide_id": 7859759,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "ZEESHAN, MAHEERAH",
-    "fide_id": 7847831,
-    "std": "Unrated",
-    "rapid": 1500,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Kazmi, Muhammad Abbas",
-    "fide_id": 7859740,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ahmed, Muhammad",
-    "fide_id": 7859856,
-    "std": "Unrated",
-    "rapid": 1425,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Warsi, Muhammad Ali",
-    "fide_id": 7859724,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Anas, Muhammad",
-    "fide_id": 7859791,
-    "std": "Unrated",
-    "rapid": 1757,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ashraf, Muhammad Kamran",
-    "fide_id": 7859830,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Parihan",
-    "fide_id": 7859864,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Daim, Rao Muhammad",
-    "fide_id": 7821697,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Barry, Rayyan Mustafa",
-    "fide_id": 7858710,
-    "std": "Unrated",
-    "rapid": 1619,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Syed Hassan",
-    "fide_id": 7859716,
-    "std": "Unrated",
-    "rapid": 1598,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Syed Hussain",
-    "fide_id": 7859783,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Arsalan, Syed Muhammad",
-    "fide_id": 7859848,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Zaidi, Syed Saqlain Raza",
-    "fide_id": 7859775,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Zayn, Syed",
-    "fide_id": 7859821,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Hadia, Syeda",
-    "fide_id": 7858779,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Tahir,",
-    "fide_id": 7859767,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Aziz, Umer Abdul",
-    "fide_id": 7858612,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Syed, Zalaeed",
-    "fide_id": 7840810,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Salaam, Alhaj Mehmoodus",
-    "fide_id": 7802897,
-    "std": 1850,
-    "rapid": 1875,
-    "blitz": 1899
-  },
-  {
-    "name": "Ansari, Raees Ahmad",
-    "fide_id": 7802900,
-    "std": 1855,
-    "rapid": 1920,
-    "blitz": 1840
-  },
-  {
-    "name": "Hussain, Muhammad Sabir",
-    "fide_id": 7824670,
-    "std": 1852,
-    "rapid": 1885,
-    "blitz": 1757
-  },
-  {
-    "name": "Farooqi, Aziz Ahmed",
-    "fide_id": 7824696,
-    "std": 2015,
-    "rapid": 1868,
-    "blitz": 1873
-  },
-  {
-    "name": "Haroon, Muhammad",
-    "fide_id": 7839669,
-    "std": 1846,
-    "rapid": 1876,
-    "blitz": 1823
-  },
-  {
-    "name": "Ali, Tayyab",
-    "fide_id": 7819692,
-    "std": 1813,
-    "rapid": 1898,
-    "blitz": 1726
-  },
-  {
-    "name": "Haq, Muhammad Imtiaz Ul",
-    "fide_id": 7818793,
-    "std": 1808,
-    "rapid": 1809,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khatri, Rouhan Ahmed",
-    "fide_id": 7818432,
-    "std": 1660,
-    "rapid": 1771,
-    "blitz": 1741
-  },
-  {
-    "name": "Ahmed, Rizwan",
-    "fide_id": 7809115,
-    "std": "Unrated",
-    "rapid": 1752,
-    "blitz": 1719
-  },
-  {
-    "name": "Farooqui, Muhammad Mueebul Islam",
-    "fide_id": 7841744,
-    "std": "Unrated",
-    "rapid": 1609,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Jawwad, Daniyal",
-    "fide_id": 7828152,
-    "std": "Unrated",
-    "rapid": 1695,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Mustafa",
-    "fide_id": 7836686,
-    "std": "Unrated",
-    "rapid": 1615,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Salman, Muhammad Aazim",
-    "fide_id": 7818564,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Fatah, Abdul",
-    "fide_id": 7858744,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ubaid, Abdullah Bin Nazish",
-    "fide_id": 7858655,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Fayyaz, Areeba",
-    "fide_id": 7841205,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Mukaddam, Arslan",
-    "fide_id": 7858647,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Kumar, Arvin",
-    "fide_id": 7858590,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ahsan, Efhaam",
-    "fide_id": 7858604,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Irfan, Hunain",
-    "fide_id": 7858620,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "KHAN, MIRHA AFTAB",
-    "fide_id": 7858639,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Shaikh, Muhammad Ayaan",
-    "fide_id": 7858582,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Muhammad Ayan",
-    "fide_id": 7840926,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Muhammad Mohibullah",
-    "fide_id": 7836864,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rashid, Muhammad",
-    "fide_id": 7858701,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Pasha, Muhammad Umer",
-    "fide_id": 7829990,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Mohammad, Noor",
-    "fide_id": 7858809,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ahmed, Saad",
-    "fide_id": 7858760,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Sufyaan, Syed Ali",
-    "fide_id": 7858728,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Hussain, Syed Masood",
-    "fide_id": 7824785,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Aashir, Syed Muhammad",
-    "fide_id": 7858698,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Shah, Syeda Amna",
-    "fide_id": 7841230,
-    "std": 1425,
-    "rapid": 1406,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Awan, Uzair Ali",
-    "fide_id": 7848919,
-    "std": "Unrated",
-    "rapid": 1540,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Saeed, Bilal",
-    "fide_id": 7858507,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Hashmi, Muhammad Hussain",
-    "fide_id": 7835493,
-    "std": "Unrated",
-    "rapid": 1684,
-    "blitz": 1636
-  },
-  {
-    "name": "Hussain, Arij Shujaat",
-    "fide_id": 7840381,
-    "std": "Unrated",
-    "rapid": 1674,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Hiyam, Mohammad",
-    "fide_id": 7840578,
-    "std": "Unrated",
-    "rapid": 1813,
-    "blitz": 1823
-  },
-  {
-    "name": "Kabir, Abdul",
-    "fide_id": 7862130,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Baig, Abdul Rafay",
-    "fide_id": 7862350,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Samad, Abdul",
-    "fide_id": 7862261,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Adnan, Abdullah",
-    "fide_id": 7862318,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Mahmood, Abdullah",
-    "fide_id": 7862148,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rahman, Abdur",
-    "fide_id": 7840977,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Munsarim, Ali",
-    "fide_id": 7862423,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Imran, Arham",
-    "fide_id": 7862369,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Armaan Ali",
-    "fide_id": 7862156,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Arnave,",
-    "fide_id": 7862164,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Asad, Aun Muhammad",
-    "fide_id": 7840993,
-    "std": "Unrated",
-    "rapid": 1807,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Tahir, Ayaz",
-    "fide_id": 7862440,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Afridi, Eshal Khan",
-    "fide_id": 7862393,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ahmed, Faraz Ashar",
-    "fide_id": 7862326,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Waheed, Hamza",
-    "fide_id": 7819633,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khushi, Hiten",
-    "fide_id": 7862415,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Waheed, Huzaifa",
-    "fide_id": 7862253,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Younus, Huzaim",
-    "fide_id": 7862172,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Sattar, Ibrahim",
-    "fide_id": 7862180,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Jibran",
-    "fide_id": 7862199,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, M. Afnan",
-    "fide_id": 7862300,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Kazmi, Mohammad Abbas",
-    "fide_id": 7859740,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rizwan, Mohammad Saadullah",
-    "fide_id": 7840373,
-    "std": "Unrated",
-    "rapid": 1751,
-    "blitz": 1660
-  },
-  {
-    "name": "Ebad, Muhammad",
-    "fide_id": 7862296,
-    "std": "Unrated",
-    "rapid": 1650,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Muhammad Haider",
-    "fide_id": 7862342,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Awan, Muhammad Haseeb",
-    "fide_id": 7862288,
-    "std": "Unrated",
-    "rapid": 1596,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Hussain, Muhammad Hashir",
-    "fide_id": 7862334,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Hassan, Muhammad Irhaam",
-    "fide_id": 7862202,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Misbahuddin, Muhammad",
-    "fide_id": 7862237,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Salman, Muhammad",
-    "fide_id": 7862270,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Talal, Muhammad",
-    "fide_id": 7845880,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Muhammad Yaseen",
-    "fide_id": 7858833,
-    "std": "Unrated",
-    "rapid": 1680,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Faraz, Muneeb",
-    "fide_id": 7862385,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Mansoor, Murtaza",
-    "fide_id": 7862245,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Baig, Nabeeha",
-    "fide_id": 7862431,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Kumar, Shubham",
-    "fide_id": 7862407,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Syed Ashar",
-    "fide_id": 7862458,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Mianoor, Ziyaan",
-    "fide_id": 7862377,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Nyle,",
-    "fide_id": 7834322,
-    "std": "Unrated",
-    "rapid": 1584,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Garib, Amaan Saad",
-    "fide_id": 7834500,
-    "std": 1453,
-    "rapid": 1413,
-    "blitz": 1435
-  },
-  {
-    "name": "Hammad, Aarib",
-    "fide_id": 7834519,
-    "std": "Unrated",
-    "rapid": 1452,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Farooqi, Abdul Rehman",
-    "fide_id": 7861893,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ghaffar, Abdul Rehman",
-    "fide_id": 7861915,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Akber, Abdullah",
-    "fide_id": 7861974,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Asghar, Areeb",
-    "fide_id": 7862016,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Kumar, Aroon",
-    "fide_id": 7840659,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "farooq, Arsh",
-    "fide_id": 7850239,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Eshall,",
-    "fide_id": 7861982,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Faisal, Faizan",
-    "fide_id": 7861907,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Hashmi, Feras Fehem",
-    "fide_id": 7836147,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Abbasi, Hasan",
-    "fide_id": 7861990,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Swaleheen, Masir",
-    "fide_id": 7861940,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Shahab, Muhammad Ahmed Bin",
-    "fide_id": 7828993,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Jamali, Muhammad Ahmed",
-    "fide_id": 7838212,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Syed, Muhammad Azaan",
-    "fide_id": 7836554,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rizvi, Muhammad Ebrahim",
-    "fide_id": 7861958,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Akif, Muhammad Eisa",
-    "fide_id": 7862008,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Farooqi, Muhammad Ibrahim",
-    "fide_id": 7850310,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Qamar, Muhammad Yameen Bin Adnan",
-    "fide_id": 7845421,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Syed, Muhammad Zoraiz",
-    "fide_id": 7836570,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Yasir, Shahan",
-    "fide_id": 7861923,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Imam, Syed Alyan",
-    "fide_id": 7861931,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Sajan, Vinil",
-    "fide_id": 7861966,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Jafri, Raif",
-    "fide_id": 7818483,
-    "std": 1751,
-    "rapid": 1823,
-    "blitz": 1750
-  },
-  {
-    "name": "Moorad, Anas Farooq",
-    "fide_id": 7833253,
-    "std": 1729,
-    "rapid": 1471,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Wala, Shayan Sohail Memon Jd",
-    "fide_id": 7828390,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Sajjad",
-    "fide_id": 7818670,
-    "std": 1683,
-    "rapid": 1667,
-    "blitz": 1692
-  },
-  {
-    "name": "Umer, Muhammad",
-    "fide_id": 7832940,
-    "std": 1615,
-    "rapid": 1541,
-    "blitz": 1532
-  },
-  {
-    "name": "Shah, Ali",
-    "fide_id": 7804512,
-    "std": 1783,
-    "rapid": 1778,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "sarwar, sulman",
-    "fide_id": 7847823,
-    "std": "Unrated",
-    "rapid": 1784,
-    "blitz": "Unrated"
-  },
-  {
-    "name": ", Abdul Rehman",
-    "fide_id": 7865252,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Farhan, Samavia",
-    "fide_id": 7862490,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Farhan, Tania",
-    "fide_id": 7865244,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Haq, Sami ul",
-    "fide_id": 7865260,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Hussain, Syed Arsalan",
-    "fide_id": 7830351,
-    "std": "Unrated",
-    "rapid": 1650,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ishaq, Afeera",
-    "fide_id": 7865279,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Hanzala",
-    "fide_id": 7841906,
-    "std": "Unrated",
-    "rapid": 1453,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rashid, Mohammed",
-    "fide_id": 7858701,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rehman, Abdul",
-    "fide_id": 7865287,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Shaheer, Muhammad",
-    "fide_id": 7820739,
-    "std": "Unrated",
-    "rapid": 1598,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Garib, Saad Rashid",
-    "fide_id": 7836031,
-    "std": "Unrated",
-    "rapid": 1460,
-    "blitz": "Unrated"
-  },
-  {
-    "name": ", Aarij Sharjeel",
-    "fide_id": 7866313,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rehman, Abdul",
-    "fide_id": 7865252,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Mubeen, Ahmed",
-    "fide_id": 7847181,
-    "std": "Unrated",
-    "rapid": 1772,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ahmed, Aqeel",
-    "fide_id": 7865139,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Jawad, Emaan",
-    "fide_id": 7861664,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Farhan",
-    "fide_id": 7866321,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Ibaa Ali",
-    "fide_id": 7865619,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Jafri, Jawad",
-    "fide_id": 7866372,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rasheed, Kamal",
-    "fide_id": 7866356,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Umair, Manaal",
-    "fide_id": 7865589,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Muhammad,",
-    "fide_id": 7861796,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Salman, Muhammad Ahyan",
-    "fide_id": 7859910,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Akhund, Muhammad Irtaza",
-    "fide_id": 7859937,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "SHAKIR, MUHAMMAD MAAZ",
-    "fide_id": 7862873,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Muhammad Mustafa",
-    "fide_id": 7865554,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Raheel, Muhammad",
-    "fide_id": 7866364,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": ", Muhammad Umar Rana",
-    "fide_id": 7866348,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Umer, Muhammad",
-    "fide_id": 7865651,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "ahmed, Muzammil",
-    "fide_id": 7866330,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Shah, Syeda Zainab",
-    "fide_id": 7850077,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Baig, Umer",
-    "fide_id": 7845898,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Khan, Yousuf Muhummad",
-    "fide_id": 7865694,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": ", Zeeshan Haider",
-    "fide_id": 7866305,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Punshi, Diviyansh Kumar",
-    "fide_id": 7835760,
-    "std": 1644,
-    "rapid": 1713,
-    "blitz": 1672
-  },
-  {
-    "name": "Khulayd, Syed Muhammad",
-    "fide_id": 7836007,
-    "std": "Unrated",
-    "rapid": 1507,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Qureshi, Aisha",
-    "fide_id": 7826800,
-    "std": "Unrated",
-    "rapid": 1502,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Abbas, Shabih",
-    "fide_id": 7827466,
-    "std": "Unrated",
-    "rapid": 1525,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rehman, Abdul",
-    "fide_id": 7867875,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Akber,, Abdullah",
-    "fide_id": 7861974,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Bouziani, Abdullah",
-    "fide_id": 7867859,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Abbas, Muhammad",
-    "fide_id": 7867867,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Taaha, Muhammad",
-    "fide_id": 7835043,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rana, Muhammad Umar",
-    "fide_id": 7866348,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Badar, Muhammad Zaigham",
-    "fide_id": 7847173,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ain, Qurrat ul",
-    "fide_id": 7830203,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Aman, Sufiyan",
-    "fide_id": 7867832,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Umair, Syed Muhammad",
-    "fide_id": 7867840,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ahmed, Aayan",
-    "fide_id": 7853726,
-    "std": "Unrated",
-    "rapid": 1558,
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Rehman, Ebad Ur",
-    "fide_id": 7835540,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Sharjeel, Aarij",
-    "fide_id": 7866313,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Mueed, Abdul",
-    "fide_id": null,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Atif, Aleyan",
-    "fide_id": null,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Yousufi, Muhammad Asif",
-    "fide_id": null,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Muhammad Umar",
-    "fide_id": 7867638,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Umair, Musab Bin",
-    "fide_id": null,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Nekpai, Nizar Ali",
-    "fide_id": null,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Qazal,",
-    "fide_id": 7868090,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Aybek, Rehmanuddin",
-    "fide_id": null,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Ali, Rohan",
-    "fide_id": null,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  },
-  {
-    "name": "Aman, Sheeraz",
-    "fide_id": null,
-    "std": "Unrated",
-    "rapid": "Unrated",
-    "blitz": "Unrated"
-  }
-]
+{
+  "updated_at": "2026-12-11T07:43:38Z",
+  "count": 285,
+  "players": [
+    {
+      "name": "Muhammad Younus",
+      "fide_id": 7800592,
+      "title": null,
+      "fed": "PAK",
+      "std": 2065,
+      "rapid": 2085,
+      "blitz": 2096,
+      "inactive": []
+    },
+    {
+      "name": "Aziz Ahmed Farooqi",
+      "fide_id": 7824696,
+      "title": null,
+      "fed": "PAK",
+      "std": 1965,
+      "rapid": 1903,
+      "blitz": 1873,
+      "inactive": []
+    },
+    {
+      "name": "Raees Ahmad Ansari",
+      "fide_id": 7802900,
+      "title": null,
+      "fed": "PAK",
+      "std": 1865,
+      "rapid": 1933,
+      "blitz": 1840,
+      "inactive": [
+        "blitz"
+      ]
+    },
+    {
+      "name": "Muhammad Sabir Hussain",
+      "fide_id": 7824670,
+      "title": null,
+      "fed": "PAK",
+      "std": 1921,
+      "rapid": 1884,
+      "blitz": 1757,
+      "inactive": [
+        "blitz"
+      ]
+    },
+    {
+      "name": "Tayyab Ali",
+      "fide_id": 7819692,
+      "title": null,
+      "fed": "PAK",
+      "std": 1751,
+      "rapid": 1920,
+      "blitz": 1726,
+      "inactive": [
+        "blitz"
+      ]
+    },
+    {
+      "name": "Alhaj Mehmoodus Salaam",
+      "fide_id": 7802897,
+      "title": null,
+      "fed": "PAK",
+      "std": 1850,
+      "rapid": 1875,
+      "blitz": 1899,
+      "inactive": [
+        "blitz",
+        "std"
+      ]
+    },
+    {
+      "name": "Muhammad Saleem",
+      "fide_id": 7816618,
+      "title": null,
+      "fed": "PAK",
+      "std": 1807,
+      "rapid": 1895,
+      "blitz": 1775,
+      "inactive": [
+        "blitz",
+        "std"
+      ]
+    },
+    {
+      "name": "Muhammad Haroon",
+      "fide_id": 7839669,
+      "title": null,
+      "fed": "PAK",
+      "std": 1863,
+      "rapid": 1887,
+      "blitz": 1823,
+      "inactive": []
+    },
+    {
+      "name": "Aayan Ahmed",
+      "fide_id": 7853726,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1643,
+      "blitz": 1874,
+      "inactive": []
+    },
+    {
+      "name": "Shakir Hussain",
+      "fide_id": 7804938,
+      "title": null,
+      "fed": "PAK",
+      "std": 1716,
+      "rapid": 1845,
+      "blitz": 1810,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Zain",
+      "fide_id": 7836694,
+      "title": null,
+      "fed": "PAK",
+      "std": 1834,
+      "rapid": 1758,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Shayan Sohail Memon Jd Wala",
+      "fide_id": 7828390,
+      "title": null,
+      "fed": "PAK",
+      "std": 1757,
+      "rapid": 1826,
+      "blitz": 1738,
+      "inactive": []
+    },
+    {
+      "name": "Raif Jafri",
+      "fide_id": 7818483,
+      "title": null,
+      "fed": "PAK",
+      "std": 1804,
+      "rapid": 1823,
+      "blitz": 1750,
+      "inactive": []
+    },
+    {
+      "name": "Mohammad Hiyam",
+      "fide_id": 7840578,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1798,
+      "blitz": 1823,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Imtiaz Ul Haq",
+      "fide_id": 7818793,
+      "title": null,
+      "fed": "PAK",
+      "std": 1808,
+      "rapid": 1789,
+      "blitz": null,
+      "inactive": [
+        "std"
+      ]
+    },
+    {
+      "name": "Aun Muhammad Asad",
+      "fide_id": 7840993,
+      "title": null,
+      "fed": "PAK",
+      "std": 1556,
+      "rapid": 1807,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Aneeq Akhtar",
+      "fide_id": 111105003,
+      "title": null,
+      "fed": "PAK",
+      "std": 1752,
+      "rapid": 1768,
+      "blitz": 1791,
+      "inactive": []
+    },
+    {
+      "name": "Rouhan Ahmed Khatri",
+      "fide_id": 7818432,
+      "title": null,
+      "fed": "PAK",
+      "std": 1660,
+      "rapid": 1785,
+      "blitz": 1741,
+      "inactive": []
+    },
+    {
+      "name": "Ali Shah",
+      "fide_id": 7804512,
+      "title": null,
+      "fed": "PAK",
+      "std": 1731,
+      "rapid": 1778,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Diviyansh Kumar Punshi",
+      "fide_id": 7835760,
+      "title": null,
+      "fed": "PAK",
+      "std": 1762,
+      "rapid": 1743,
+      "blitz": 1707,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Anas",
+      "fide_id": 7859791,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1757,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Rizwan Ahmed",
+      "fide_id": 7809115,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1752,
+      "blitz": 1719,
+      "inactive": [
+        "blitz"
+      ]
+    },
+    {
+      "name": "Bilal Saeed",
+      "fide_id": 7858507,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1752,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Komail Abbas Rizvi",
+      "fide_id": 7818157,
+      "title": null,
+      "fed": "PAK",
+      "std": 1700,
+      "rapid": 1751,
+      "blitz": 1669,
+      "inactive": []
+    },
+    {
+      "name": "Mohammad Saadullah Rizwan",
+      "fide_id": 7840373,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1751,
+      "blitz": 1660,
+      "inactive": []
+    },
+    {
+      "name": "Mohit Kumar",
+      "fide_id": 7840560,
+      "title": null,
+      "fed": "PAK",
+      "std": 1735,
+      "rapid": 1601,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Mohammed Rashid",
+      "fide_id": 7858701,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1726,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Sameez Sarfaraz",
+      "fide_id": 7819684,
+      "title": null,
+      "fed": "PAK",
+      "std": 1605,
+      "rapid": 1725,
+      "blitz": 1712,
+      "inactive": [
+        "blitz"
+      ]
+    },
+    {
+      "name": "Sulman Sarwar",
+      "fide_id": 7847823,
+      "title": null,
+      "fed": "PAK",
+      "std": 1723,
+      "rapid": 1712,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ahmed Mubeen",
+      "fide_id": 7847181,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1722,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Mohibullah Khan",
+      "fide_id": 7836864,
+      "title": null,
+      "fed": "PAK",
+      "std": 1569,
+      "rapid": 1721,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Hunain Irfan",
+      "fide_id": 7858620,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1714,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Asim Khan",
+      "fide_id": 7820470,
+      "title": null,
+      "fed": "PAK",
+      "std": 1609,
+      "rapid": 1707,
+      "blitz": 1605,
+      "inactive": []
+    },
+    {
+      "name": "Efhaam Ahsan",
+      "fide_id": 7858604,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1702,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Anas Farooq Moorad",
+      "fide_id": 7833253,
+      "title": null,
+      "fed": "PAK",
+      "std": 1701,
+      "rapid": 1584,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Moiz Qamar",
+      "fide_id": 7819129,
+      "title": null,
+      "fed": "PAK",
+      "std": 1695,
+      "rapid": 1688,
+      "blitz": 1641,
+      "inactive": [
+        "std"
+      ]
+    },
+    {
+      "name": "Maheerah Zeeshan",
+      "fide_id": 7847831,
+      "title": null,
+      "fed": "PAK",
+      "std": 1694,
+      "rapid": 1500,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Sajjad Ali",
+      "fide_id": 7818670,
+      "title": null,
+      "fed": "PAK",
+      "std": 1683,
+      "rapid": 1667,
+      "blitz": 1692,
+      "inactive": []
+    },
+    {
+      "name": "Ziyaan",
+      "fide_id": 7828810,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1691,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Daniyal Jawwad",
+      "fide_id": 7828152,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1688,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Taaha",
+      "fide_id": 7835043,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1687,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Hussain Hashmi",
+      "fide_id": 7835493,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1684,
+      "blitz": 1636,
+      "inactive": []
+    },
+    {
+      "name": "Arvin Kumar",
+      "fide_id": 7858590,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1681,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Arij Shujaat Hussain",
+      "fide_id": 7840381,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1674,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Umar Ali",
+      "fide_id": 7867638,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1674,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Hassaan Tariq",
+      "fide_id": 7821751,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1673,
+      "blitz": 1599,
+      "inactive": []
+    },
+    {
+      "name": "Ahmed Majid",
+      "fide_id": 7820828,
+      "title": null,
+      "fed": "PAK",
+      "std": 1642,
+      "rapid": 1669,
+      "blitz": 1610,
+      "inactive": [
+        "blitz",
+        "std"
+      ]
+    },
+    {
+      "name": "Zenobia Wasif",
+      "fide_id": 7800746,
+      "title": "WCM",
+      "fed": "PAK",
+      "std": 1629,
+      "rapid": 1667,
+      "blitz": 1658,
+      "inactive": []
+    },
+    {
+      "name": "Haris Ali",
+      "fide_id": 7851561,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1667,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Yaseen Khan",
+      "fide_id": 7858833,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1667,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ebad",
+      "fide_id": 7862296,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1650,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Arsalan Hussain",
+      "fide_id": 7830351,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1650,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Salahuddin Amir",
+      "fide_id": 7818092,
+      "title": null,
+      "fed": "PAK",
+      "std": 1617,
+      "rapid": 1569,
+      "blitz": 1646,
+      "inactive": [
+        "blitz",
+        "std"
+      ]
+    },
+    {
+      "name": "Muhammad Ayaan Attara",
+      "fide_id": 7834403,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1636,
+      "blitz": 1640,
+      "inactive": [
+        "blitz"
+      ]
+    },
+    {
+      "name": "Muhammad Haseeb Awan",
+      "fide_id": 7862288,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1638,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Rayyan Mustufa Barry",
+      "fide_id": 7858710,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1631,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Aarij Sharjeel",
+      "fide_id": 7866313,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1623,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Mustafa Ali",
+      "fide_id": 7836686,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1615,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Umer",
+      "fide_id": 7832940,
+      "title": null,
+      "fed": "PAK",
+      "std": 1615,
+      "rapid": 1541,
+      "blitz": 1532,
+      "inactive": []
+    },
+    {
+      "name": "Hussain Ahmed Siddiqui",
+      "fide_id": 7819293,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1613,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Mueebul Islam Farooqui",
+      "fide_id": 7841744,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1613,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Abbas",
+      "fide_id": 7867867,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": 1608,
+      "inactive": []
+    },
+    {
+      "name": "Abdullah Akber",
+      "fide_id": 7861974,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1607,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Shaheer",
+      "fide_id": 7820739,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1598,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Aazim Salman",
+      "fide_id": 7818564,
+      "title": null,
+      "fed": "PAK",
+      "std": 1593,
+      "rapid": 1566,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Suleman",
+      "fide_id": 7880928,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1590,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Nyle",
+      "fide_id": 7834322,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1584,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Hassan Ali",
+      "fide_id": 7859716,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1583,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Feras Fehem Hashmi",
+      "fide_id": 7836147,
+      "title": null,
+      "fed": "PAK",
+      "std": 1580,
+      "rapid": 1544,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Zeeshan Haider",
+      "fide_id": 7866305,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1569,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ibrahim Sattar",
+      "fide_id": 7862180,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1557,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Mirha Aftab Khan",
+      "fide_id": 7858639,
+      "title": null,
+      "fed": "PAK",
+      "std": 1495,
+      "rapid": 1553,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Fayyaz Sarwar Jamali",
+      "fide_id": 7857500,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1552,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Mahrez Fayyaz",
+      "fide_id": 7837100,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1548,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Qazal",
+      "fide_id": 7868090,
+      "title": null,
+      "fed": "PAK",
+      "std": 1504,
+      "rapid": 1545,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Uzair Ali Awan",
+      "fide_id": 7848919,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1540,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Bilal",
+      "fide_id": 7818360,
+      "title": null,
+      "fed": "PAK",
+      "std": 1540,
+      "rapid": 1536,
+      "blitz": null,
+      "inactive": [
+        "std"
+      ]
+    },
+    {
+      "name": "Muhammad Sayam Hussain",
+      "fide_id": 7851545,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1539,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ebad Ur Rehman",
+      "fide_id": 7835540,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1535,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Areeba Fayyaz",
+      "fide_id": 7841205,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1530,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Aroon Kumar",
+      "fide_id": 7840659,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1529,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Zaigham Badar",
+      "fide_id": 7847173,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1527,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Shabih Abbas",
+      "fide_id": 7827466,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1525,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ahyan Salman",
+      "fide_id": 7859910,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1514,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Aisha Qureshi",
+      "fide_id": 7826800,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1498,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Amaan Saad Garib",
+      "fide_id": 7834500,
+      "title": null,
+      "fed": "PAK",
+      "std": 1489,
+      "rapid": 1400,
+      "blitz": 1435,
+      "inactive": []
+    },
+    {
+      "name": "Qurrat ul Ain",
+      "fide_id": 7830203,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1476,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Muhammad Khulayd",
+      "fide_id": 7836007,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1471,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Saad Rashid Garib",
+      "fide_id": 7836031,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1460,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Sufiyan Aman",
+      "fide_id": 7867832,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1460,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syeda Amna Shah",
+      "fide_id": 7841230,
+      "title": null,
+      "fed": "PAK",
+      "std": 1457,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Aarib Hammad",
+      "fide_id": 7834519,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1452,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Hanzala Khan",
+      "fide_id": 7841906,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1425,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ahmed",
+      "fide_id": 7859856,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": 1425,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Maadhav Kumar",
+      "fide_id": 7840594,
+      "title": null,
+      "fed": "PAK",
+      "std": 1408,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Aaban Shehzad",
+      "fide_id": 7840950,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Aamna Jadoon",
+      "fide_id": 7884001,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Aariz Ali Khoja",
+      "fide_id": 7858817,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abbas Hanzala",
+      "fide_id": 7851731,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Fatah",
+      "fide_id": 7858744,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Hadi",
+      "fide_id": 7884028,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Hafeez Narejo",
+      "fide_id": 7859813,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Kabir",
+      "fide_id": 7862130,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Mueed",
+      "fide_id": 7863284,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Rafay Baig",
+      "fide_id": 7862350,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Rauf",
+      "fide_id": 7831048,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Rehman",
+      "fide_id": 7865252,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Rehman",
+      "fide_id": 7865287,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Rehman Farooqi",
+      "fide_id": 7861893,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Rehman Ghaffar",
+      "fide_id": 7861915,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdul Samad",
+      "fide_id": 7862261,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdullah Adnan",
+      "fide_id": 7862318,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdullah Bin Nazish Ubaid",
+      "fide_id": 7858655,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdullah Bouziani",
+      "fide_id": 7867859,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdullah Khurram",
+      "fide_id": 7884117,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdullah Mahmood",
+      "fide_id": 7862148,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdulrehman",
+      "fide_id": 7867875,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Abdur Rahman",
+      "fide_id": 7840977,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Adnan Ahsan",
+      "fide_id": 7859732,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Afeera Ishaq",
+      "fide_id": 7865279,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Affan Ali Dogar",
+      "fide_id": 7885563,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ahmed Hussain",
+      "fide_id": 7883978,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ali Imran",
+      "fide_id": 7881061,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ali Mohammad",
+      "fide_id": 7884087,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ali Munsarim",
+      "fide_id": 7862423,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ali Raza",
+      "fide_id": 7884010,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ali Raza",
+      "fide_id": 7884044,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ameer Muaviya",
+      "fide_id": 7885881,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ammar Yasir Jalbani",
+      "fide_id": 7859880,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Anas Ahmed",
+      "fide_id": 7854897,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Aqeel Ahmed",
+      "fide_id": 7865139,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Areeba Abid Hussain",
+      "fide_id": 7877463,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Areesh Farooqi",
+      "fide_id": 7884680,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Arham Imran",
+      "fide_id": 7862369,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Armaan Ali Khan",
+      "fide_id": 7862156,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Arnave",
+      "fide_id": 7862164,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Arsh Farooq",
+      "fide_id": 7850239,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Arslan Mukaddam",
+      "fide_id": 7858647,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Asad Ullah",
+      "fide_id": 7847815,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ashama Abbasi",
+      "fide_id": 7885792,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ayan Abid",
+      "fide_id": 7854676,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ayaz Tahir",
+      "fide_id": 7862440,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ayesha",
+      "fide_id": 7840691,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Burhanuddin Zainulabedeen",
+      "fide_id": 7883986,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Daniyal Amir Ahmed",
+      "fide_id": 7876815,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Emaad Bhora",
+      "fide_id": 7877129,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Emaan Jawad",
+      "fide_id": 7861664,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Eshal Khan Afridi",
+      "fide_id": 7862393,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Eshall",
+      "fide_id": 7861982,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Faaz Ashar Ahmed",
+      "fide_id": 7862326,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Fahad Bin Zubair",
+      "fide_id": 7884478,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Faizan Faisal",
+      "fide_id": 7861907,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Farhan Ali",
+      "fide_id": 7866321,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Faryal Gul",
+      "fide_id": 7884451,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Faysal Nisar",
+      "fide_id": 7863306,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ghulam Hussain",
+      "fide_id": 7880766,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Hamna Jamal",
+      "fide_id": 7884079,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Hamza Ayaz",
+      "fide_id": 7885814,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Hamza Waheed",
+      "fide_id": 7819633,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Haris Hussain",
+      "fide_id": 7883960,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Harmain",
+      "fide_id": 7884850,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Hasan Abbasi",
+      "fide_id": 7861990,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Haseeb Hameed",
+      "fide_id": 7873212,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Hiten Khushi",
+      "fide_id": 7862415,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Huzaifa Waheed",
+      "fide_id": 7862253,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Huzaim Younus",
+      "fide_id": 7862172,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ibaa Ali Khan",
+      "fide_id": 7865619,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Jawad Jafri",
+      "fide_id": 7866372,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Jibran Khan",
+      "fide_id": 7862199,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Kamal Rasheed",
+      "fide_id": 7866356,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Kanwar Muhammad Saim",
+      "fide_id": 7883951,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Khizar Khurram Khan",
+      "fide_id": 7884125,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Lavizah Zeeshan",
+      "fide_id": 7859759,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Mahd Aijaz Ahmed",
+      "fide_id": 7885830,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Manaal Umair",
+      "fide_id": 7865589,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Masir Swaleheen",
+      "fide_id": 7861940,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Mohammad Abbas Kazmi",
+      "fide_id": 7859740,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Abdullah",
+      "fide_id": 7879342,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Abdullah Bin Obaid",
+      "fide_id": 7884184,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Adnan",
+      "fide_id": 7885946,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Afnan Ali",
+      "fide_id": 7862300,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ahmed Bin Shahab",
+      "fide_id": 7828993,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ahmed Jamali",
+      "fide_id": 7838212,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ali",
+      "fide_id": 7884192,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ali Waris",
+      "fide_id": 7859724,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Anas",
+      "fide_id": 7884036,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ayaan Sajid",
+      "fide_id": 7884443,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ayaan Shaikh",
+      "fide_id": 7858582,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ayan Khan",
+      "fide_id": 7840926,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Azaan Syed",
+      "fide_id": 7836554,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Eisa Akif",
+      "fide_id": 7862008,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Hamza Musani",
+      "fide_id": 7884109,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Hashir",
+      "fide_id": 7884826,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Hashir Hussain",
+      "fide_id": 7862334,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Hashir Shazad",
+      "fide_id": 7883935,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Hussain",
+      "fide_id": 7883943,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Hussain Rauf",
+      "fide_id": 7884427,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Ibrahim Farooqui",
+      "fide_id": 7850310,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Irhaam Hasan",
+      "fide_id": 7862202,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Irtaza Akhund",
+      "fide_id": 7859937,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Isaam",
+      "fide_id": 7884060,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Junaid Raza",
+      "fide_id": 7884842,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Kamran Ashraf",
+      "fide_id": 7859830,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Maaz Shakir",
+      "fide_id": 7862873,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Misbahuddin",
+      "fide_id": 7862237,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Mueed Zubair",
+      "fide_id": 7885920,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Mumtaz Ali Laghari",
+      "fide_id": 7861796,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Mustafa Khan",
+      "fide_id": 7865554,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Mustafa Rizwan",
+      "fide_id": 7884753,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Raheel",
+      "fide_id": 7866364,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Saad Rafiq",
+      "fide_id": 7885822,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Salman",
+      "fide_id": 7862270,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Shahan Yasir",
+      "fide_id": 7861923,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Somaan Shehzad",
+      "fide_id": 7840969,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Sulaiman Khan",
+      "fide_id": 7884141,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Talal",
+      "fide_id": 7845880,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Umair Mirza",
+      "fide_id": 7885571,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Umar Rana",
+      "fide_id": 7866348,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Umar Siddiqui",
+      "fide_id": 7885687,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Umer",
+      "fide_id": 7865651,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Umer Iqbal Siddiqui",
+      "fide_id": 7884516,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Umer Pasha",
+      "fide_id": 7829990,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Usman",
+      "fide_id": 7883994,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Wahaj",
+      "fide_id": 7884095,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Wali Siddique",
+      "fide_id": 7885806,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Yameen Bin Adnan Qamar",
+      "fide_id": 7845421,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muhammad Zoraiz Syed",
+      "fide_id": 7836570,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muneeb Faraz",
+      "fide_id": 7862385,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Murtaza Mansoor Hussain",
+      "fide_id": 7862245,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Muzammil Ahmed",
+      "fide_id": 7866330,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Nabeeha Baig",
+      "fide_id": 7862431,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Nezar Ali Nekpai",
+      "fide_id": 7869347,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Noor Muhammad",
+      "fide_id": 7858809,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Osaid Ul Haq",
+      "fide_id": 7885938,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Parihan Khan",
+      "fide_id": 7859864,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Qursum Saeed Junjua",
+      "fide_id": 7884834,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Raguel Rangel",
+      "fide_id": 7884168,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Rao Muhammad Daim",
+      "fide_id": 7821697,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Rayaan",
+      "fide_id": 7884400,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Rayyan Noman",
+      "fide_id": 7885849,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Saad Ahmed",
+      "fide_id": 7858760,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Saleh Saeed",
+      "fide_id": 7884770,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Samavia Farhan",
+      "fide_id": 7862490,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Sami ul Haq",
+      "fide_id": 7865260,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Sarim Karim",
+      "fide_id": 7884788,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Shubham Kumar",
+      "fide_id": 7862407,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Sijil Rahim Hasnani",
+      "fide_id": 7877455,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Sineha Lohana",
+      "fide_id": 7885865,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Sparsh Raj",
+      "fide_id": 7885954,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Ali Sufyaan",
+      "fide_id": 7858728,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Alyan Imam",
+      "fide_id": 7861931,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Areeb Asghar",
+      "fide_id": 7862016,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Asad Raza Shah",
+      "fide_id": 7885997,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Ashar Ali",
+      "fide_id": 7862458,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Hussain Ali",
+      "fide_id": 7859783,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Masood Hussain",
+      "fide_id": 7824785,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Muhammad Aashir",
+      "fide_id": 7858698,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Muhammad Amaan Nizam",
+      "fide_id": 7884150,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Muhammad Arsalan",
+      "fide_id": 7859848,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Muhammad Ebrahim Rizvi",
+      "fide_id": 7861958,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Muhammad Haider Ali",
+      "fide_id": 7862342,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Muhammad Hasan",
+      "fide_id": 7883919,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Muhammad Umair",
+      "fide_id": 7867840,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Rahman Shah",
+      "fide_id": 7885857,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Saqlain Raza Zaidi",
+      "fide_id": 7859775,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syed Zayn",
+      "fide_id": 7859821,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syeda Hadia",
+      "fide_id": 7858779,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syeda Javeria",
+      "fide_id": 7885911,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Syeda Zainab Shah",
+      "fide_id": 7850077,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Tahir Ali",
+      "fide_id": 7859767,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Tania Farhan",
+      "fide_id": 7865244,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Umar Khurram Khan",
+      "fide_id": 7885962,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Umer Abdul Aziz",
+      "fide_id": 7858612,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Umer Atif Siddiqui",
+      "fide_id": 7884354,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Umer Baig",
+      "fide_id": 7845898,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Unaiza Siddiqui",
+      "fide_id": 7885903,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Vinil Sajan",
+      "fide_id": 7861966,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Vivek Anand",
+      "fide_id": 7885873,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Waniya Anas",
+      "fide_id": 7884818,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Waniya Hussain",
+      "fide_id": 7885890,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Yahya Alvi",
+      "fide_id": 7841892,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Yousuf Muhummad Khan",
+      "fide_id": 7865694,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Zalaeed Syed",
+      "fide_id": 7840810,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ziauddin Ansari",
+      "fide_id": 7884052,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    },
+    {
+      "name": "Ziyaan Mianoor",
+      "fide_id": 7862377,
+      "title": null,
+      "fed": "PAK",
+      "std": null,
+      "rapid": null,
+      "blitz": null,
+      "inactive": []
+    }
+  ]
+}

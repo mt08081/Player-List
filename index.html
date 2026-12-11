@@ -1,229 +1,359 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chess Club FIDE Directory</title>
-  <style>
-    :root {
-      --primary: #60a5fa;
-      --bg: #0b1220;
-      --card-bg: #111a2e;
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --border: #22314d;
-      --surface: #0f172a;
-    }
+  <title>Chessedicts PlayerBase — Official FIDE Directory</title>
+  <meta name="description" content="Official FIDE ratings, titles, and FIDE IDs across Classical, Rapid, and Blitz for Chessedicts Chess Club players.">
+  <meta name="theme-color" content="#0A0B0F">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    .header {
-      text-align: center;
-      margin-bottom: 30px;
-    }
-
-    .header h1 { margin-bottom: 8px; font-size: 2rem; }
-    .header p { color: var(--muted); margin: 0; }
-
-    .controls {
-      display: flex;
-      gap: 12px;
-      margin-bottom: 20px;
-      flex-wrap: wrap;
-    }
-
-    #search {
-      flex: 1;
-      min-width: 240px;
-      padding: 12px 16px;
-      font-size: 1rem;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--surface);
-      color: var(--text);
-      outline: none;
-    }
-
-    #search::placeholder { color: var(--muted); }
-
-    #filter-rated {
-      padding: 12px 16px;
-      font-size: 0.95rem;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--surface);
-      color: var(--text);
-      cursor: pointer;
-    }
-
-    .table-container {
-      background: var(--card-bg);
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      overflow-x: auto;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-    }
-
-    th {
-      background: #16233b;
-      padding: 14px 16px;
-      font-weight: 600;
-      cursor: pointer;
-      user-select: none;
-    }
-
-    th:hover { background: #1d2d4a; }
-
-    td {
-      padding: 14px 16px;
-      border-top: 1px solid var(--border);
-    }
-
-    tr:hover td { background-color: #17243d; }
-
-    .badge {
-      display: inline-block;
-      padding: 4px 8px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 0.9rem;
-      background: #1e3a5f;
-      color: #bfdbfe;
-    }
-
-    .unrated {
-      background: #1f2937;
-      color: #a8b4c8;
-      font-weight: normal;
-    }
-
-    .fide-link {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .fide-link:hover { text-decoration: underline; }
-  </style>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('chessedicts-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#directory">Skip to player directory</a>
 
-  <div class="header">
-    <h1>Chessedicts PlayerBase</h1>
-    <p>Official FIDE Ratings across Classical, Rapid, and Blitz time controls of everyone who has taken part in our tournaments.</p>
+  <!-- Sticky Compact Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#top" class="brand-lockup" aria-label="Chessedicts PlayerBase Home">
+        <img
+          src="assets/knight-mark-dark.png"
+          data-dark-src="assets/knight-mark-dark.png"
+          data-light-src="assets/knight-mark-light.png"
+          alt=""
+          class="brand-mark theme-asset"
+          width="32"
+          height="29"
+        >
+        <span class="brand-wordmark">
+          <span class="brand-title">CHESSEDICTS</span>
+          <span class="brand-sub">PLAYERBASE</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="nav-search-btn"
+          id="nav-search-btn"
+          aria-label="Focus search bar"
+          title="Search players (/)"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="nav-search-label">Search</span>
+          <kbd class="kbd-hint">/</kbd>
+        </button>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to Ivory theme"
+          title="Switch Obsidian / Ivory board theme"
+        >
+          <span class="board-squares" aria-hidden="true">
+            <span class="sq sq-a"></span>
+            <span class="sq sq-b"></span>
+            <span class="sq sq-b"></span>
+            <span class="sq sq-a"></span>
+          </span>
+          <span class="theme-toggle-text" id="theme-toggle-text">Ivory</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-board-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-logo-wrap">
+          <img
+            src="assets/logo-full-dark.png"
+            data-dark-src="assets/logo-full-dark.png"
+            data-light-src="assets/logo-full-light.png"
+            alt="Chessedicts Chess Club"
+            class="hero-logo theme-asset"
+            width="160"
+            height="180"
+          >
+        </div>
+
+        <p class="hero-kicker">OFFICIAL CLUB ROSTER</p>
+        <h1 class="hero-title">Chessedicts PlayerBase</h1>
+        <p class="hero-subtitle">Official FIDE Ratings &amp; ID Directory</p>
+        <div class="hero-divider" aria-hidden="true">
+          <span class="hero-divider-line"></span>
+          <span class="hero-divider-diamond"></span>
+          <span class="hero-divider-line"></span>
+        </div>
+
+        <div class="stats-strip" aria-label="Club rating summary">
+          <div class="stat-chip">
+            <span class="stat-label">Total Players</span>
+            <span class="stat-value mono" id="stat-total">—</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-chip">
+            <span class="stat-label">FIDE Rated</span>
+            <span class="stat-value mono" id="stat-rated">—</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <button type="button" class="stat-chip stat-chip-btn" id="stat-top-btn" title="Filter or highlight highest rated player">
+            <span class="stat-label">Highest Rated</span>
+            <span class="stat-value" id="stat-top-wrap">
+              <span class="mono stat-gold" id="stat-top-rating">—</span>
+              <span class="stat-player-name" id="stat-top-name"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Directory Controls & Data -->
+    <section class="directory-section" id="directory">
+      <div class="command-bar">
+        <div class="search-wrap">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search by name or FIDE ID…"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Search by player name or FIDE ID"
+          >
+          <div class="search-right">
+            <kbd class="kbd-hint search-kbd" id="search-kbd" aria-hidden="true">/</kbd>
+            <button type="button" class="clear-btn" id="clear-search" aria-label="Clear search" hidden>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="controls-row">
+          <div class="filter-pills" role="tablist" aria-label="Filter players by FIDE rating category">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">
+              <span>All</span>
+              <span class="pill-count mono" id="count-all">0</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="rated" role="tab" aria-selected="false">
+              <span>Rated</span>
+              <span class="pill-count mono" id="count-rated">0</span>
+            </button>
+            <button type="button" class="filter-pill pill-std" data-filter="std" role="tab" aria-selected="false">
+              <svg class="tc-icon tc-icon-std" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 22h14"></path><path d="M5 2h14"></path><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"></path><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"></path>
+              </svg>
+              <span>Classical</span>
+              <span class="pill-count mono" id="count-std">0</span>
+            </button>
+            <button type="button" class="filter-pill pill-rapid" data-filter="rapid" role="tab" aria-selected="false">
+              <svg class="tc-icon tc-icon-rapid" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle>
+              </svg>
+              <span>Rapid</span>
+              <span class="pill-count mono" id="count-rapid">0</span>
+            </button>
+            <button type="button" class="filter-pill pill-blitz" data-filter="blitz" role="tab" aria-selected="false">
+              <svg class="tc-icon tc-icon-blitz" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+              <span>Blitz</span>
+              <span class="pill-count mono" id="count-blitz">0</span>
+            </button>
+          </div>
+
+          <div class="meta-sort-row">
+            <p class="results-meta" id="results-meta" aria-live="polite">Loading directory…</p>
+            <div class="sort-control">
+              <label for="sort-select" class="sort-label">Sort</label>
+              <select id="sort-select" class="sort-select" aria-label="Sort players">
+                <option value="best:desc">Best Rating</option>
+                <option value="rapid:desc">Rapid (High–Low)</option>
+                <option value="std:desc">Classical (High–Low)</option>
+                <option value="blitz:desc">Blitz (High–Low)</option>
+                <option value="name:asc">Name (A–Z)</option>
+                <option value="name:desc">Name (Z–A)</option>
+                <option value="fide_id:asc">FIDE ID (Asc)</option>
+                <option value="fide_id:desc">FIDE ID (Desc)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Loading Skeleton -->
+      <div class="loading-state" id="loading-state" aria-hidden="true">
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+      </div>
+
+      <!-- Error State -->
+      <div class="state-card" id="error-state" hidden>
+        <img
+          src="assets/knight-mark-dark.png"
+          data-dark-src="assets/knight-mark-dark.png"
+          data-light-src="assets/knight-mark-light.png"
+          alt=""
+          class="state-emblem theme-asset"
+          width="68"
+          height="61"
+        >
+        <h2 class="state-title">Unable to load player directory</h2>
+        <p class="state-desc" id="error-message">Please check your connection and try loading the FIDE roster again.</p>
+        <button type="button" class="btn-gold" id="retry-btn">Retry</button>
+      </div>
+
+      <!-- Empty State -->
+      <div class="state-card" id="empty-state" hidden>
+        <img
+          src="assets/knight-mark-dark.png"
+          data-dark-src="assets/knight-mark-dark.png"
+          data-light-src="assets/knight-mark-light.png"
+          alt=""
+          class="state-emblem theme-asset"
+          width="68"
+          height="61"
+        >
+        <h2 class="state-title">No players found on this rank</h2>
+        <p class="state-desc">No club member matched your current search or time-control filter.</p>
+        <button type="button" class="btn-gold" id="reset-filters-btn">Reset filters</button>
+      </div>
+
+      <!-- Desktop Table View -->
+      <div class="table-shell" id="table-shell" hidden>
+        <table class="player-table">
+          <thead>
+            <tr>
+              <th class="col-rank" scope="col">#</th>
+              <th class="col-name sortable" scope="col" data-sort-key="name" aria-sort="none">
+                <button type="button" class="th-btn">
+                  <span>Player</span>
+                  <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+              <th class="col-id sortable" scope="col" data-sort-key="fide_id" aria-sort="none">
+                <button type="button" class="th-btn">
+                  <span>FIDE ID</span>
+                  <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+              <th class="col-tc sortable" scope="col" data-sort-key="std" aria-sort="none">
+                <button type="button" class="th-btn th-btn-right">
+                  <svg class="tc-icon tc-icon-std" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 22h14"></path><path d="M5 2h14"></path><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"></path><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"></path>
+                  </svg>
+                  <span>Classical</span>
+                  <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+              <th class="col-tc sortable" scope="col" data-sort-key="rapid" aria-sort="none">
+                <button type="button" class="th-btn th-btn-right">
+                  <svg class="tc-icon tc-icon-rapid" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle>
+                  </svg>
+                  <span>Rapid</span>
+                  <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+              <th class="col-tc sortable" scope="col" data-sort-key="blitz" aria-sort="none">
+                <button type="button" class="th-btn th-btn-right">
+                  <svg class="tc-icon tc-icon-blitz" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                  <span>Blitz</span>
+                  <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+
+      <!-- Mobile Card View -->
+      <div class="cards-list" id="cards-list" hidden></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img
+          src="assets/knight-mark-dark.png"
+          data-dark-src="assets/knight-mark-dark.png"
+          data-light-src="assets/knight-mark-light.png"
+          alt=""
+          class="footer-emblem theme-asset"
+          width="32"
+          height="29"
+        >
+        <div>
+          <p class="footer-title">Chessedicts Chess Club</p>
+          <p class="footer-sub" id="footer-updated">Official FIDE Rating Directory</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://ratings.fide.com/" target="_blank" rel="noopener noreferrer" class="footer-link">
+          FIDE Ratings Portal
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toast-text">Copied FIDE ID</span>
   </div>
 
-  <div class="controls">
-    <input type="text" id="search" placeholder="Search by player name or FIDE ID..." oninput="applyFilters()">
-    <select id="filter-rated" onchange="applyFilters()">
-      <option value="all">Show All Players</option>
-      <option value="rapid">Has Rapid Rating</option>
-      <option value="blitz">Has Blitz Rating</option>
-      <option value="std">Has Classical Rating</option>
-    </select>
-  </div>
-
-  <div class="table-container">
-    <table>
-      <thead>
-        <tr>
-          <th onclick="sortTable('name')">Name ⇕</th>
-          <th onclick="sortTable('fide_id')">FIDE ID ⇕</th>
-          <th onclick="sortTable('std')">Classical ⇕</th>
-          <th onclick="sortTable('rapid')">Rapid ⇕</th>
-          <th onclick="sortTable('blitz')">Blitz ⇕</th>
-        </tr>
-      </thead>
-      <tbody id="player-table"></tbody>
-    </table>
-  </div>
-
-  <script>
-    let players = [];
-    let sortDirection = {};
-
-    // Load rating data
-    fetch('players.json')
-      .then(res => res.json())
-      .then(data => {
-        players = data;
-        renderTable(players);
-      });
-
-    function renderTable(data) {
-      const tbody = document.getElementById('player-table');
-      if (data.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="5" style="text-align:center; color:var(--muted); padding:24px;">No players found</td></tr>';
-        return;
-      }
-
-      tbody.innerHTML = data.map(p => `
-        <tr>
-          <td><strong>${p.name}</strong></td>
-          <td>${p.fide_id ? `<a class="fide-link" href="https://ratings.fide.com/profile/${p.fide_id}" target="_blank">${p.fide_id}</a>` : '<span class="unrated">N/A</span>'}</td>
-          <td>${renderBadge(p.std)}</td>
-          <td>${renderBadge(p.rapid)}</td>
-          <td>${renderBadge(p.blitz)}</td>
-        </tr>
-      `).join('');
-    }
-
-    function renderBadge(val) {
-      return typeof val === 'number' 
-        ? `<span class="badge">${val}</span>` 
-        : `<span class="badge unrated">Unrated</span>`;
-    }
-
-    function applyFilters() {
-      const query = document.getElementById('search').value.toLowerCase().trim();
-      const filterMode = document.getElementById('filter-rated').value;
-
-      const filtered = players.filter(p => {
-        const matchesQuery = p.name.toLowerCase().includes(query) || 
-                             (p.fide_id && p.fide_id.toString().includes(query));
-        
-        let matchesFilter = true;
-        if (filterMode === 'rapid') matchesFilter = typeof p.rapid === 'number';
-        if (filterMode === 'blitz') matchesFilter = typeof p.blitz === 'number';
-        if (filterMode === 'std') matchesFilter = typeof p.std === 'number';
-
-        return matchesQuery && matchesFilter;
-      });
-
-      renderTable(filtered);
-    }
-
-    function sortTable(key) {
-      sortDirection[key] = !sortDirection[key];
-      const asc = sortDirection[key];
-
-      players.sort((a, b) => {
-        let valA = a[key] ?? -1;
-        let valB = b[key] ?? -1;
-
-        if (typeof valA === 'string' && valA === 'Unrated') valA = -1;
-        if (typeof valB === 'string' && valB === 'Unrated') valB = -1;
-
-        if (valA < valB) return asc ? -1 : 1;
-        if (valA > valB) return asc ? 1 : -1;
-        return 0;
-      });
-
-      applyFilters();
-    }
-  </script>
+  <script src="app.js" defer></script>
 </body>
 </html>

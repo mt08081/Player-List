@@ -1,0 +1,115 @@
+name: Sync FIDE Ratings & Deploy Pages
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    # Weekly refresh every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+    # Monthly refresh on the 2nd at 06:00 UTC (after FIDE's 1st-of-month list release)
+    - cron: "0 6 2 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check whether FIDE sync is needed
+        id: check
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "should_sync=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [[ ! -f "players.json" ]]; then
+            echo "should_sync=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          BEFORE="${{ github.event.before }}"
+          if [[ -n "$BEFORE" && "$BEFORE" != "0000000000000000000000000000000000000000" ]] && git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            CHANGED=$(git diff --name-only "$BEFORE" "${{ github.sha }}")
+          elif git rev-parse HEAD~1 >/dev/null 2>&1; then
+            CHANGED=$(git diff --name-only HEAD~1 HEAD)
+          else
+            echo "should_sync=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if echo "$CHANGED" | grep -Eq '^(Player List - All Players\.csv|fetch_ratings\.py)$'; then
+            echo "should_sync=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_sync=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Python
+        if: steps.check.outputs.should_sync == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        if: steps.check.outputs.should_sync == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Sync FIDE ratings into players.json
+        if: steps.check.outputs.should_sync == 'true'
+        run: python fetch_ratings.py
+
+      - name: Commit updated players.json
+        if: steps.check.outputs.should_sync == 'true'
+        run: |
+          if git diff --quiet players.json; then
+            echo "No changes to players.json."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add players.json
+            git commit -m "chore: sync FIDE ratings"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Assemble static site bundle
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html styles.css app.js players.json _site/
+          cp -r assets _site/assets
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
